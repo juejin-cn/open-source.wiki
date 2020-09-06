@@ -7,7 +7,7 @@
   - [期刊发布说明](https://github.com/juejin-im/open-source/wiki/期刊发布说明)
 ## [官方文档及手册](https://github.com/juejin-im/open-source/wiki#官方文档及手册)
   - [掘金社区可以提供哪些支持？](./wiki)
-  - [文案排版规则指北](./文案排版规则指北)
+  - [文案排版规则指北](https://github.com/juejin-im/open-source/wiki/文案排版规则指北)
 ## [往期精选](./)
 ## 其他福利
  - [优秀项目及作者提名](./)
